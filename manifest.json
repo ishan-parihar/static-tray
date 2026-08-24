@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "ishanp.static-tray",
+  "name": "Static Tray",
+  "version": "1.0.0",
+  "author": "ishan-parihar",
+  "description": "Always-expanded static system tray — no chevron, all icons visible. Designed for the segmented pill bar where a sliding drawer is not implementable.",
+  "kinds": ["bar-widget"],
+  "entryPoints": { "barWidget": "Tray.qml" },
+  "barWidget": {
+    "displayName": "Static Tray",
+    "description": "Always-expanded static tray, no chevron.",
+    "category": "Status",
+    "allowMultiple": false
+  },
+  "omarchy": { "clonedFrom": "omarchy.tray" }
+}
